@@ -1,0 +1,8 @@
+{
+    "API_BASE_URL": "http://localhost:3000",
+    "MOVIES_URL": "http://localhost:3000/movies",
+    "USERS_URL": "http://localhost:3000/users",
+    "CATEGORIES_URL": "http://localhost:3000/categories",
+    "WS_URL": "ws://localhost:3000/ws",
+    "QUEUE_URL": "http://localhost:3001"
+}
